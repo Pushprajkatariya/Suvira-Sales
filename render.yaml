@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: suvira-sales-app
+    runtime: python
+    buildCommand: ""
+    startCommand: HOST=0.0.0.0 PORT=$PORT python3 server.py
+    envVars:
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        value: suvirafragrance@gmail.com
+      - key: SMTP_FROM
+        value: suvirafragrance@gmail.com
+      - key: SMTP_PASS
+        sync: false
